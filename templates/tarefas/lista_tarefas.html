@@ -1,0 +1,19 @@
+{% extends 'tarefas/base.html' %} 
+{% block titulo %}Lista de Tarefas{% endblock %}
+
+{% block content %}
+    <h2>Tarefas Pendentes</h2>
+    
+    <ul>
+        {% for tarefa in tarefas %}
+            <li>{{ tarefa }}</li>
+        {% endfor %}
+    </ul>
+    
+    {% comment %}
+        A variável 'tarefas' foi enviada pela view no dicionário de contexto.
+        O loop {% for tarefa in tarefas %} percorre cada item.
+        A tag {{ tarefa }} exibe o valor do item atual dentro do <li>.
+    {% endcomment %}
+    
+{% endblock %}
